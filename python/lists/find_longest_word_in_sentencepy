@@ -1,0 +1,16 @@
+
+
+def find_max_word(sentence):
+    max_word= ""
+    for word in sentence.split():
+        if  len(word) > len(max_word):
+         max_word = word
+
+    return max_word    
+
+
+
+
+
+sentence = "tarun likes automation testing"
+print (sentence ,find_max_word(sentence))
